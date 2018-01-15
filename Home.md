@@ -1,0 +1,1 @@
+`<iframe scrolling="no"  frameborder="0" width="350" height="350" src="https://lap.lazada.com/generator/banner.php?banner_id=5a5cc45659b66"></iframe>`
